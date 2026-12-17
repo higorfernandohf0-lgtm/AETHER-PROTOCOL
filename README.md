@@ -67,8 +67,6 @@ graph TD
 
 ## 📊 Gas Report
 
-## 📊 Gas Report
-
 Summary of gas costs from `forge test --gas-report` (56 tests passing):
 
 | Contract / Function | Avg Gas |
