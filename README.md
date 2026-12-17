@@ -67,7 +67,39 @@ graph TD
 
 ## 📊 Gas Report
 
-<!-- Paste the summarized output of `forge test --gas-report` here: deposit, withdraw, allocate, propose. -->
+<## 📊 Gas Report
+
+Summary of gas costs from `forge test --gas-report` (56 tests passing):
+
+| Contract / Function | Avg Gas |
+| :--- | :--- |
+| **AetherVault** | |
+| deposit | 47,264 |
+| redeem | 36,325 |
+| mint | 50,315 |
+| withdraw | 56,061 |
+| allocate | 69,893 |
+| deallocate | 60,947 |
+| emergencyWithdraw | 66,895 |
+| totalAssets | 10,067 |
+| **AetherAaveStrategy** | |
+| supply | 62,870 |
+| withdraw | 60,657 |
+| **AetherOracleGuard** | |
+| getValidatedPrice | 7,801 |
+| **AetherGovernor** | |
+| propose | 67,868 |
+| castVote | 82,742 |
+| queue | 143,434 |
+| execute | 92,715 |
+| **AetherToken** | |
+| delegate | 94,612 |
+| transfer | 59,501 |
+| permit | 49,308 |
+
+Note: Gas costs are measured on the local Foundry test environment and may vary slightly on-chain.
+
+!-- Paste the summarized output of `forge test --gas-report` here: deposit, withdraw, allocate, propose. -->
 
 ---
 
