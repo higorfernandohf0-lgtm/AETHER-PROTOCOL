@@ -97,8 +97,6 @@ Summary of gas costs from `forge test --gas-report` (56 tests passing):
 
 *Note: Gas costs are measured on the local Foundry test environment and may vary slightly on-chain.*
 
-!-- Paste the summarized output of `forge test --gas-report` here: deposit, withdraw, allocate, propose. -->
-
 ---
 
 ## 🧠 Design Decisions & Limitations
