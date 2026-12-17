@@ -67,7 +67,7 @@ graph TD
 
 ## 📊 Gas Report
 
-<## 📊 Gas Report
+## 📊 Gas Report
 
 Summary of gas costs from `forge test --gas-report` (56 tests passing):
 
@@ -97,7 +97,7 @@ Summary of gas costs from `forge test --gas-report` (56 tests passing):
 | transfer | 59,501 |
 | permit | 49,308 |
 
-Note: Gas costs are measured on the local Foundry test environment and may vary slightly on-chain.
+*Note: Gas costs are measured on the local Foundry test environment and may vary slightly on-chain.*
 
 !-- Paste the summarized output of `forge test --gas-report` here: deposit, withdraw, allocate, propose. -->
 
