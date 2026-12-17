@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aether Protocol — Live Demo</title>
+<style>
+  :root { --bg: #09090b; --surface: #121216; --line: #27272a; --text: #fafafa; --muted: #a1a1aa; --accent: #8b5cf6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-bottom: 16px; }
+  .card h2 { font-size: 16px; margin: 0 0 14px; color: var(--accent); }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 16px; margin: 0; font-size: 14px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
+  a { color: var(--accent); }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #1a1a20; border: 1px solid var(--line); font-size: 12px; color: var(--muted); margin-right: 6px; }
+  .status { color: #34d399; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Aether Protocol</h1>
+  <p class="sub">ERC-4626 Vault · Aave V3 · Chainlink Oracle Guard · On-chain Governance</p>
+
+  <div class="card">
+    <h2>Live Vault Data (Sepolia)</h2>
+    <dl>
+      <dt>Network</dt><dd>Ethereum Sepolia (Chain ID 11155111)</dd>
+      <dt>Vault Proxy</dt><dd><a href="https://sepolia.etherscan.io/address/0x1bE3b171848b3FFEb21f64A5CBcB5579b23f382e" target="_blank">0x1bE3b171848b3FFEb21f64A5CBcB5579b23f382e</a></dd>
+      <dt>Implementation</dt><dd><a href="https://sepolia.etherscan.io/address/0x24d93d14c3Fb9f54A999d1441e8AE3853AD797c8" target="_blank">0x24d93d14c3Fb9f54A999d1441e8AE3853AD797c8</a></dd>
+      <dt>Governance</dt><dd><a href="https://sepolia.etherscan.io/address/0x3B17E7f41Ec5B84c028d5E94F2F28dC9968a66EC" target="_blank">Governor</a> · <a href="https://sepolia.etherscan.io/address/0x36b4d40384e974d3067050111cfB5F823FCBf1Ed" target="_blank">Timelock</a></dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h2>On-chain Status</h2>
+    <div>
+      <span class="badge">Tests: 56 passing</span>
+      <span class="badge">Coverage: 84.5%</span>
+      <span class="badge status">Verified on Etherscan</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Links</h2>
+    <dl>
+      <dt>GitHub</dt><dd><a href="https://github.com/higorfernandohf0-lgtm/AETHER-PROTOCOL" target="_blank">AETHER-PROTOCOL</a></dd>
+      <dt>README</dt><dd><a href="https://github.com/higorfernandohf0-lgtm/AETHER-PROTOCOL#readme" target="_blank">Documentation & Threat Model</a></dd>
+    </dl>
+  </div>
+</div>
+</body>
+</html>
