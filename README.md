@@ -2,6 +2,8 @@
 
 **Upgradeable DeFi Vault & Risk Management Infrastructure**
 
+🔗 **Live demo:** https://aether-protocol-frontend.vercel.app
+
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.24-blue)]()
 [![Foundry](https://img.shields.io/badge/Built%20with-Foundry-orange)]()
 [![Tests](https://img.shields.io/badge/Tests-56%20passing-brightgreen)]()
